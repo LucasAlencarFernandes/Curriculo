@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Lucas Alencar Fernandes</title>
+    <style>
+        /* Reset e configurações básicas */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 5px;
+        }
+        
+        /* Estilo do cabeçalho */
+        header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+        }
+        
+        .profile-img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            margin-right: 25px;
+            border: 3px solid #3498db;
+        }
+        
+        .header-info h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 28px;
+        }
+        
+        .header-info h3 {
+            color: #7f8c8d;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+        
+        /* Estilo da navegação */
+        nav {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+        
+        nav p {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #3498db;
+        }
+        
+        /* Estilo das seções */
+        section {
+            margin-bottom: 25px;
+        }
+        
+        section h2 {
+            color: #2c3e50;
+            border-bottom: 1px solid #ecf0f1;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        section h3 {
+            color: #3498db;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        section h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        
+        .education-item, .course-item, .experience-item {
+            margin-bottom: 20px;
+        }
+        
+        .education-item p, .course-item p, .experience-item p {
+            margin-bottom: 5px;
+        }
+        
+        .date {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+        
+        /* Estilo do rodapé */
+        footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .profile-img {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="https://avatars.githubusercontent.com/u/114627589?s=400&u=756cb0a756ee96e99770eeeaa81dafb6f24cc694&v=4" 
+                 alt="Foto de Lucas Alencar Fernandes" class="profile-img">
+            <div class="header-info">
+                <h1>Lucas Alencar Fernandes</h1>
+                <h3>Brasileiro, solteiro, 13/05/2002</h3>
+                <div class="contact-info">
+                    <div>Bairro Patriarca, São Paulo - SP - CEP: 03548-000</div>
+                    <div>Telefone: (11) 98211-2403</div>
+                    <div>E-mail: lucasdealencarfernandes@gmail.com</div>
+                    <div>LinkedIn: <a href="https://www.linkedin.com/in/lucasalencarfernandes/">lucasalencarfernandes</a></div>
+                    <div>GitHub: <a href="https://github.com/LucasXiomi">LucasXiomi</a></div>
+                </div>
+            </div>
+        </header>
+        
+        <nav>
+            <p>Navegação</p>
+            <ul>
+                <li><a href="#objetivo">Objetivo</a></li>
+                <li><a href="#formacao">Formação Acadêmica</a></li>
+                <li><a href="#cursos">Cursos Complementares</a></li>
+                <li><a href="#experiencia">Experiência Profissional</a></li>
+                <li><a href="#atividades">Atividades Extracurriculares</a></li>
+            </ul>
+        </nav>
+        
+        <section id="objetivo">
+            <h2>Objetivo</h2>
+            <p>Atuar na área de Front End, desenvolvendo interfaces web modernas e responsivas, aplicando conhecimentos em HTML, CSS, JavaScript e outras tecnologias relacionadas.</p>
+        </section>
+        
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+            <div class="education-item">
+                <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                <p>Concluído</p>
+                <p class="date">2025</p>
+            </div>
+        </section>
+        
+        <section id="cursos">
+            <h2>Cursos Complementares</h2>
+            
+            <div class="course-item">
+                <h3>IOS – Instituto da Oportunidade Social</h3>
+                <h4>Desenvolvimento Web</h4>
+                <ul>
+                    <li>HTML</li>
+                    <li>Git e GitHub</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Soft Skills</li>
+                    <li>Projeto Integrador</li>
+                </ul>
+                <p class="date">Conclusão: 12/2025 | Carga Horária: 300 horas</p>
+            </div>
+            
+            <div class="course-item">
+                <h3>IOS – Instituto da Oportunidade Social</h3>
+                <h4>Suporte em TI</h4>
+                <ul>
+                    <li>Manutenção de máquinas</li>
+                    <li>Pacote Office</li>
+                    <li>Instalação e gerenciamento Windows e redes</li>
+                    <li>Soft Skills</li>
+                    <li>Projeto Integrador</li>
+                </ul>
+                <p class="date">Conclusão: 07/2024 | Carga Horária: 300 horas</p>
+            </div>
+        </section>
+        
+        <section id="experiencia">
+            <h2>Experiência Profissional</h2>
+            <div class="experience-item">
+                <h3>C6 Bank</h3>
+                <h4>Field Service - Aprendiz</h4>
+                <p class="date">Período: 02/09/2024 até 01/01/2026</p>
+            </div>
+        </section>
+        
+        <section id="atividades">
+            <h2>Atividades Extracurriculares</h2>
+            <p>Atividade IBM Skills – Com Instrutor - 8 Horas</p>
+
+<div class="course-item">
+    <h3>KA Solution</h3>
+    <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+    <ul>
+        <li>Conceitos de computação em nuvem</li>
+        <li>Serviços principais do Azure</li>
+        <li>Segurança, privacidade e conformidade</li>
+        <li>Preços e suporte do Azure</li>
+    </ul>
+    <p class="date">Conclusão: 26/10/2024 | Carga Horária: 8 horas</p>
+</div>
+
+<div class="course-item">
+    <h3>KA Solution</h3>
+    <h4>Microsoft Azure Administrator (AZ-104)</h4>
+    <ul>
+        <li>Gerenciamento de identidades no Azure</li>
+        <li>Implementação e gerenciamento de armazenamento</li>
+        <li>Configuração de redes virtuais</li>
+        <li>Monitoramento e backup de recursos</li>
+    </ul>
+    <p class="date">Período: 23/11/2024 a 14/12/2024 | Carga Horária: 32 horas</p>
+</div>
+
+        </section>
+        
+        <footer>
+            <p>Atualizado em: <span id="current-date"></span></p>
+        </footer>
+    </div>
+    
+    <script>
+        // Adiciona a data atual no rodapé
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('pt-BR');
+    </script>
+</body>
+</html>
